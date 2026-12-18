@@ -1,0 +1,5 @@
+# Datos del curso: no se redistribuyen
+*.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
