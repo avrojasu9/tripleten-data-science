@@ -56,6 +56,3 @@ Python · pandas · matplotlib · Jupyter
 
 Diagnóstico y limpieza de datos, funciones reutilizables, validación automática de calidad, análisis comparativo con `groupby` y `crosstab`, normalización para comparar grupos de distinto tamaño, visualización y comunicación prudente de resultados.
 
-## Uso de IA
-
-El proyecto original se desarrolló con apoyo de IA para explicar conceptos y revisar código, y fue aprobado por TripleTen. Esta versión se reestructuró con asistencia de IA (Claude): funciones, comprobaciones, gráficos y la ampliación de reproducciones por usuario. Todas las cifras salen de ejecutar el código sobre los datos y fueron revisadas por la autora.
